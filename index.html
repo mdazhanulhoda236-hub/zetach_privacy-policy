@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Zetach</title>
+  <style>
+    :root {
+      --bg-base: #f5f7fa;
+      --bg-orb-1: rgba(255, 255, 255, 0.96);
+      --bg-orb-2: rgba(226, 232, 240, 0.72);
+      --glass-top: rgba(255, 255, 255, 0.88);
+      --glass-bottom: rgba(246, 248, 251, 0.78);
+      --glass-border: rgba(203, 213, 225, 0.72);
+      --glass-highlight: rgba(255, 255, 255, 0.95);
+      --text-primary: #111827;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --pill-bg: rgba(241, 245, 249, 0.9);
+      --pill-border: rgba(203, 213, 225, 0.85);
+      --accent-ink: #0f172a;
+      --danger-bg: rgba(254, 242, 242, 0.86);
+      --rdanger-border: rgba(248, 113, 113, 0.45);
+      --danger-text: #991b1b;
+    }
+
+    body.dark-theme {
+      --bg-base: #0d1117;
+      --bg-orb-1: rgba(30, 41, 59, 0.65);
+      --bg-orb-2: rgba(15, 23, 42, 0.85);
+      --glass-top: rgba(30, 36, 46, 0.86);
+      --glass-bottom: rgba(20, 25, 34, 0.80);
+      --glass-border: rgba(148, 163, 184, 0.24);
+      --glass-highlight: rgba(255, 255, 255, 0.08);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --pill-bg: rgba(51, 65, 85, 0.55);
+      --pill-border: rgba(148, 163, 184, 0.28);
+      --accent-ink: #f8fafc;
+      --danger-bg: rgba(127, 29, 29, 0.28);
+      --danger-border: rgba(248, 113, 113, 0.42);
+      --danger-text: #fecaca;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body:not(.light-theme) {
+        --bg-base: #0d1117;
+        --bg-orb-1: rgba(30, 41, 59, 0.65);
+        --bg-orb-2: rgba(15, 23, 42, 0.85);
+        --glass-top: rgba(30, 36, 46, 0.86);
+        --glass-bottom: rgba(20, 25, 34, 0.80);
+        --glass-border: rgba(148, 163, 184, 0.24);
+        --glass-highlight: rgba(255, 255, 255, 0.08);
+        --text-primary: #f1f5f9;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --pill-bg: rgba(51, 65, 85, 0.55);
+        --pill-border: rgba(148, 163, 184, 0.28);
+        --accent-ink: #f8fafc;
+        --danger-bg: rgba(127, 29, 29, 0.28);
+        --danger-border: rgba(248, 113, 113, 0.42);
+        --danger-text: #fecaca;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, var(--bg-orb-1) 0%, transparent 48%),
+        radial-gradient(circle at 88% 22%, var(--bg-orb-2) 0%, transparent 52%),
+        var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.62;
+      font-size: 15px;
+      padding: 16px 14px 36px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .glass-card {
+      background: linear-gradient(165deg, var(--glass-top), var(--glass-bottom));
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        inset 0 1px 0 var(--glass-highlight),
+        0 8px 24px rgba(15, 23, 42, 0.05);
+      border-radius: 20px;
+      padding: 18px 18px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-ink);
+      margin-top: 12px;
+      margin-bottom: 4px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .pill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-primary);
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      border-radius: 12px;
+      padding: 5px 10px;
+    }
+
+    .danger-card {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .danger-card h2 {
+      color: var(--danger-text);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      padding-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="glass-card">
+      <span class="hero-badge">Zetach Legal Document</span>
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how <strong>Zetach</strong> (founded and created by
+        <strong>Md Azhanul Hoda</strong>) collects, stores, uses, and protects your information when
+        you use the Zetach Android application and study platform.
+      </p>
+      <div class="meta-row">
+        <span>Effective Date: December 11, 2026</span>
+        <span>Application: Zetach</span>
+        <span>Founder: Md Azhanul Hoda</span>
+      </div>
+    </header>
+
+    <section class="glass-card">
+      <h2>1. Information We Collect</h2>
+      <h3>Account &amp; Authentication Details</h3>
+      <p>
+        When you sign in with Google via Jetpack Credential Manager and Firebase Authentication, we
+        receive your account identifier (UID), full name, email address, and profile photo URL to
+        authenticate your session and keep your learning workspace synced across devices.
+      </p>
+
+      <h3>Academic Profile &amp; Progress</h3>
+      <ul>
+        <li><strong>Profile Settings:</strong> Name, bio, class level (Classes 1–12 and beyond), academic stream, target exam, and daily study goal hours.</li>
+        <li><strong>Learning Activity:</strong> Course enrollments, lesson progress, study timetable entries, focus timer sessions, personal tasks, test attempts, scores, and analytics insights.</li>
+      </ul>
+
+      <h3>Zetach AI Assistant &amp; Multimodal Inputs</h3>
+      <p>
+        Prompts, follow-up conversation threads, voice transcripts, and images you upload from your
+        gallery or capture with your camera are sent to Zetach AI (powered by Firebase AI Logic /
+        Gemini models) to generate educational explanations and visual solutions. Saved chat history
+        is stored in your private user conversation records so you can restore threads later.
+      </p>
+
+      <h3>Study Groups &amp; Shared Notes</h3>
+      <p>
+        When you create or join a public or invite-only study room, messages and notes you choose to
+        post inside that room become visible to fellow members of that group.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <h2>2. Device Permissions Used</h2>
+      <p>
+        Zetach requests optional permissions only when you actively invoke the corresponding feature:
+      </p>
+      <div class="pill-grid">
+        <span class="pill">Camera (Capture study problems)</span>
+        <span class="pill">Microphone (Voice NLP Assistant)</span>
+        <span class="pill">Notifications (Study reminders)</span>
+        <span class="pill">Photo Picker (Zero-permission gallery)</span>
+        <span class="pill">Internet &amp; Network (Cloud sync &amp; AI)</span>
+      </div>
+      <p style="margin-top: 10px;">
+        We use the Android Photo Picker so you can select images or study documents without granting
+        broad storage access permissions.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <h2>3. How We Protect &amp; Store Your Data</h2>
+      <ul>
+        <li><strong>Owner-Isolated Cloud Rules:</strong> Your profile settings, private AI conversations, enrollments, timetable, and exam attempts are protected by strict Firebase Firestore user-isolation rules.</li>
+        <li><strong>Leaderboard Privacy:</strong> Only non-sensitive display names, academic class/track labels, and aggregate points appear on the student leaderboard. Email addresses and private conversations are never shared publicly.</li>
+        <li><strong>Device-Local Storage:</strong> Personal study tasks and the offline PYQ question bank are stored locally on your device using an encrypted Android SQLite/Room store for fast access.</li>
+        <li><strong>No Data Selling:</strong> Zetach never sells, rents, or trades student personal data to third-party advertisers.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>4. Your Privacy Controls</h2>
+      <ul>
+        <li>Edit your academic profile, stream, and reminder preferences at any time inside <strong>Profile</strong> and <strong>Settings</strong>.</li>
+        <li>Rename, search, delete individual AI conversations, or clear your entire AI chat history from the chat sidebar.</li>
+        <li>Leave study groups or remove notes you uploaded inside a study room.</li>
+        <li>Revoke optional Camera, Microphone, or Notification permissions anytime in Android System Settings.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card danger-card">
+      <h2>5. Account &amp; Data Deletion</h2>
+      <p>
+        You may permanently delete your Zetach account at any time directly inside the app from
+        <strong>Profile &rarr; Account Deletion</strong> or <strong>Settings &rarr; Account Deletion</strong>.
+      </p>
+      <p>
+        Confirming account deletion permanently removes your profile, leaderboard entry, enrollments,
+        exam attempts, timetable, study tasks, AI chat history, and Firebase Authentication account
+        from both your device and Zetach cloud storage.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <h2>6. Student Safety &amp; Policy Updates</h2>
+      <p>
+        Zetach is built as an educational study companion for school and competitive-exam learners
+        (Classes 1–12 and higher preparation). We encourage students and guardians to use safe,
+        respectful study practices in community study groups.
+      </p>
+      <p>
+        If we update this Privacy Policy to reflect new features or legal requirements, the updated
+        effective date will be displayed at the top of this document inside the Zetach app.
+      </p>
+      <h3>Contact &amp; Support</h3>
+      <p>
+        For privacy questions, account assistance, or feedback, please use the built-in
+        <strong>Help &amp; Support</strong> section inside Zetach.
+      </p>
+    </section>
+
+    <footer>
+      Zetach &bull; Founded &amp; Created by Md Azhanul Hoda &bull; Learn. Practice. Achieve.
+    </footer>
+  </main>
+</body>
+</html>
